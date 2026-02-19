@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-bambu-printer",
+  "version": "1.0.0",
+  "description": "Real-time Bambu Lab printer monitoring plugin for OpenClaw",
+  "main": "index.ts",
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "bambu",
+    "bambu-lab",
+    "3d-printer",
+    "mqtt"
+  ],
+  "author": "ph",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/openclaw-bambu-printer"
+  },
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  }
+}

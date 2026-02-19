@@ -1,0 +1,52 @@
+{
+  "id": "openclaw-bambu-printer",
+  "name": "Bambu Printer Monitor",
+  "version": "1.0.0",
+  "description": "Real-time Bambu Lab printer monitoring via MQTT. Notifies on print start, progress, completion, errors, and pauses.",
+  "author": "ph",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "ip": {
+        "type": "string",
+        "description": "Bambu printer IP address"
+      },
+      "port": {
+        "type": "number",
+        "default": 8883,
+        "description": "MQTT port (default: 8883)"
+      },
+      "username": {
+        "type": "string",
+        "default": "bblp",
+        "description": "MQTT username (default: bblp)"
+      },
+      "password": {
+        "type": "string",
+        "description": "Bambu printer access code (from printer settings)"
+      },
+      "notifyChannel": {
+        "type": "string",
+        "description": "Channel to send notifications (e.g., telegram, discord)"
+      },
+      "notifyTo": {
+        "type": "string",
+        "description": "Recipient ID for notifications"
+      },
+      "progressMilestones": {
+        "type": "array",
+        "items": { "type": "number" },
+        "default": [25, 50, 75, 100],
+        "description": "Progress percentages to notify on"
+      }
+    },
+    "required": ["ip", "password"]
+  },
+  "uiHints": {
+    "ip": { "label": "Printer IP Address", "placeholder": "192.168.1.xxx" },
+    "password": { "label": "Access Code", "sensitive": true },
+    "notifyChannel": { "label": "Notification Channel", "placeholder": "telegram" },
+    "notifyTo": { "label": "Recipient ID", "placeholder": "123456789" }
+  }
+}
