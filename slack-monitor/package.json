@@ -1,0 +1,22 @@
+{
+  "name": "openclaw-slack-monitor",
+  "version": "1.0.0",
+  "description": "Real-time Slack monitoring plugin for OpenClaw via Socket Mode",
+  "main": "index.js",
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "slack",
+    "socket-mode",
+    "monitoring"
+  ],
+  "author": "ph",
+  "license": "MIT",
+  "dependencies": {
+    "@slack/socket-mode": "^2.0.0",
+    "@slack/web-api": "^7.0.0"
+  },
+  "openclaw": {
+    "extensions": ["./index.js"]
+  }
+}

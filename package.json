@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-plugins",
+  "version": "1.0.0",
+  "description": "Custom OpenClaw plugins collection",
+  "private": true,
+  "author": "ph",
+  "license": "MIT",
+  "workspaces": [
+    "bambu-printer",
+    "slack-monitor"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspaces"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/openclaw-plugins"
+  },
+  "keywords": [
+    "openclaw",
+    "plugins"
+  ]
+}

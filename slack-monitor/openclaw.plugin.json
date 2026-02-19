@@ -1,0 +1,50 @@
+{
+  "id": "openclaw-slack-monitor",
+  "name": "Slack Monitor",
+  "version": "1.0.0",
+  "description": "Real-time Slack monitoring via Socket Mode. Watches specific channels for mentions and keywords, sends alerts to configured channel.",
+  "author": "ph",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "appToken": {
+        "type": "string",
+        "description": "Slack App-Level Token (xapp-...)"
+      },
+      "userToken": {
+        "type": "string",
+        "description": "Slack User Token (xoxp-...) for API calls"
+      },
+      "watchChannels": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Channel IDs to monitor"
+      },
+      "watchUserIds": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "User IDs to watch for mentions (e.g., UG1NMCQ2F)"
+      },
+      "watchKeywords": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Keywords to watch for (case-insensitive)"
+      },
+      "watchDMs": {
+        "type": "boolean",
+        "default": true,
+        "description": "Also monitor DMs"
+      },
+      "notifyChannel": {
+        "type": "string",
+        "description": "Channel to send notifications (e.g., telegram)"
+      },
+      "notifyTo": {
+        "type": "string",
+        "description": "Recipient ID for notifications"
+      }
+    },
+    "required": ["appToken", "userToken"]
+  }
+}
